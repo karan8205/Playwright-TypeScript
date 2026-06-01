@@ -114,6 +114,7 @@ test.describe('OrangeHRM Login Tests', () => {
     expect(isSuccess).toBe(true);
 
     console.log('✅ TC06: LoginHelper flow completed – Dashboard confirmed');
+    
   });
 });
 
