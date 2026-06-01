@@ -1,0 +1,12 @@
+{
+  "qa": {
+    "userName": "Admin",
+    "password": "admin123",
+    "role": "Administrator"
+  },
+  "dev": {
+    "userName": "Admin",
+    "password": "admin123",
+    "role": "Administrator"
+  }
+}

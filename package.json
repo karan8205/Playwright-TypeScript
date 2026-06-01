@@ -1,0 +1,21 @@
+{
+  "name": "playwright-typescript-framework",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript automation framework with POM, fixtures, retry and reporting",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:qa": "cross-env ENV=qa npx playwright test",
+    "test:dev": "cross-env ENV=dev npx playwright test",
+    "report": "npx playwright show-report",
+    "test:headed:qa": "cross-env ENV=qa npx playwright test --headed",
+    "test:headed:dev": "cross-env ENV=dev npx playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0",
+    "@types/node": "^20.12.7",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
